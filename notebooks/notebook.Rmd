@@ -14,12 +14,12 @@ install.packages("data.table")
 
 ```{r}
 library(data.table)
-species <- fread("data/899_Species.csv") 
-synonyms <- fread("data/synonyms.csv")
-traits <- fread("data/traits.csv")
-observation <- fread("data/observation.csv")
-survey_header <- fread("data/header.csv")
-location <- fread("data/location.csv")
+species <- fread("../data/899_Species.csv") 
+synonyms <- fread("../data/synonyms.csv")
+traits <- fread("../data/traits.csv")
+observation <- fread("../data/observation.csv")
+survey_header <- fread("../data/header.csv")
+location <- fread("../data/location.csv")
 ```
 
 ### Describe raw data
@@ -53,7 +53,7 @@ colnames(chosen_table) # Get all column names
 ```{r}
 library(data.table) 
 ## Rename columns 
-observations <- fread("data/observation.csv")
+observations <- fread("../data/observation.csv")
 setnames(observations, old = c("sd_ID", "sd_SpeciesORIG","sd_quality", "sd_Breeding"), new = c("survey_id","species_id", "survey_quality", "breeding_status"), skip_absent = TRUE)   
 colnames(observations) 
 ```
@@ -71,7 +71,7 @@ unique(observations$survey_quality)
 ##### 1. Rename species table
 
 ```{r}
-species <- fread("data/899_Species.csv")  
+species <- fread("../data/899_Species.csv")  
 setnames(species, old = c("spNo", "sName", "sciName","IOC_Species_ID", "species_Notes", "observation_Count"), new = c("species_id", "species_name", "species_sciname", "ioc_species_id", "species_notes", "observation_count"), skip_absent = TRUE)   
 colnames(species) 
 ```
@@ -81,7 +81,7 @@ colnames(species)
 #### Locations
 
 ```{r}
-locations <- fread("data/location.csv")
+locations <- fread("../data/location.csv")
 setnames(locations, old = c("bl_ID", "bl_Location", "bl_Lat", "bl_Lon", "region_Code", "header_Count", "Min_Alt", "Max_Alt"), new = c("location_id", "location_name", "latitude", "longitude", "region_code", "header_count", "min_altitude", "max_altitude"),  skip_absent = TRUE) 
 
  
@@ -90,7 +90,7 @@ setnames(locations, old = c("bl_ID", "bl_Location", "bl_Lat", "bl_Lon", "region_
 #### Header Table
 
 ```{r}
-survey_header <- fread("data/header.csv")  
+survey_header <- fread("../data/header.csv")  
 
 old_names = c("s_ID", "s_Atlasser", "s_StartF", "s_DateL", "s_Latitude", "s_Longitude", "s_Locality", "k_Latitude", "k_Longitude", "observation_count", "s_Qualifier", "s_Notes")  
 new_names = c("survey_id", "survey_atlasser", "survey_start", "survey_end", "latitude", "longitude", "survey_location", "key_latitude", "key_longitude", "observation_count", "survey_qualifier", "survey_notes")

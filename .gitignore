@@ -41,7 +41,6 @@ vignettes/*.pdf
 .Renviron
 
 # pkgdown site
-docs/
 
 # translation temp files
 po/*~
@@ -80,3 +79,4 @@ venv/
 *.html
 
 documents/
+.virtual_documents/
