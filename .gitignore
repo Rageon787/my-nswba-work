@@ -80,3 +80,5 @@ venv/
 
 documents/
 .virtual_documents/
+
+CLAUDE.md

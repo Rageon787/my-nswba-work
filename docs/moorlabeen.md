@@ -1,3 +1,6 @@
+Task spec from Dorothy:
+
+```
 Dear Ragav,
  
 sorry for my late reply, I’ve been away for a few days of relaxation before the summer.
@@ -13,4 +16,27 @@ The submission is due 10th December.
 have fun
 Cheers
 Dorothy
+```
+
+## Subtasks 
+
+- [ ] load the .kml file into the python notebook using geopandas   
+- [ ] Apply a grid on the region defined by the .kml file. 
+    - [ ] 5 minute radius grid same as the atlassers data. 
+    - [ ] Overlapping regions can be identified by the center data.
+- [ ] set of all birds observed in that region across every year.List of
+
+
+
+## Questions: 
+
+1) What is a .kml file? 
+kml stands for keyhole markup language. It contains similar to xml files. Basically a bunch of points that form a polygon 
+
+2) How do I process kml files in python? 
+Geopandas data frame
+
+3) Applying a grid to the kml data.
+The altassers data uses 10 minute blocks. which means that a degree can hold 6 blocks. So I find hte 
+
 
