@@ -1,0 +1,10 @@
+@page { size: A4; margin: 16mm 14mm; }
+body { font-family: Georgia, serif; font-size: 10.5pt; line-height: 1.45; color:#1c1c1c; max-width:none; }
+p { margin: 0 0 9px; }
+img { width: 100%; margin: 4px 0 10px; }
+code { font-family: Menlo, monospace; font-size: 9.5pt; background:#f2f2f2; padding:1px 3px; }
+table { border-collapse: collapse; width: 100%; font-family: Helvetica, Arial, sans-serif; font-size: 7.3pt; margin: 4px 0 14px; }
+th { text-align:left; background:#1f3d2b; color:white; padding: 3px 4px; font-weight:600; }
+td { border-bottom: 1px solid #ddd; padding: 2px 4px; vertical-align: top; }
+tr { break-inside: avoid; }
+header, #title-block-header { display:none; }
