@@ -40,3 +40,12 @@ Geopandas data frame
 The altassers data uses 10 minute blocks. which means that a degree can hold 6 blocks. So I find hte 
 
 
+## Email body
+
+Hi Dorothy and Dick, 
+
+This document explains my work and findings on the Moorlarben Task that you assigned to me last week. 
+
+I processed the file in python with the help of a library called geopandas. Then I applied a 10 minute grid onto the region just like the format in the Atlassers dataset. 
+
+After finding the overlap with the locations in the atlassers database. I was surprised to find that it only overlapped with one block. 
