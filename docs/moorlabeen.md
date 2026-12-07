@@ -48,4 +48,23 @@ This document explains my work and findings on the Moorlarben Task that you assi
 
 I processed the file in python with the help of a library called geopandas. Then I applied a 10 minute grid onto the region just like the format in the Atlassers dataset. 
 
-After finding the overlap with the locations in the atlassers database. I was surprised to find that it only overlapped with one block. 
+After finding the overlap with the locations in the atlassers database. I was surprised to find that it only overlapped with one block ``Cooyal (Munghorn Gap NR west)``. 
+
+(insert figure for the overlap here) 
+
+Using the observations data up till DES, There were 3,227 surveys done in this block and 218 species have been observed of which 17 species have "Woodland" as their primary habitat. Going by the ALA IUCN classification, only one of these species is at-risk,  The **Southern Whiteface** (Vulnerable). However, the data tells that it was last observed only in 1999 for a total of 64 times. 
+
+This is the data of the **Southern Whiteface** from my code:
+
+```
+72	Southern Whiteface	Aphelocephala leucopsis	VU	64	1967	1999	Atlas	Invertebrate	3.0	On ground	Woodland	3.0	Dome/Oven	Tree
+```
+
+I'm also attaching a csv file of containing the data of all the 17 Woodland species observed in this block. 
+
+I haven't able to find the reporting rate trends of these species but I'll be meeting with Stephen tomorrow so i'll share this list with him to find out the reporting rates .    
+
+This task took me a total of 3 hours to complete from initial setup, research and code. Apart from the reporting rates, please let me know if anything is amiss, I am happy to do more work.   
+
+
+
